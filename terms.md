@@ -22,9 +22,9 @@ If you are a minor, a legal guardian must accept these terms on your behalf.
 ## 4. Plans and Prices
 
 ### 4.1 Free Plan
-* **Limit:** 5 PDFs/month
+* **Limit:** 5 TAB Captures and 2 Smart Selections per day (resets daily)
 * **Cost:** Free
-* **Renewal:** Automatic every month
+* **Renewal:** Automatic daily reset
 
 ### 4.2 PRO Plan
 * **Limit:** Unlimited PDFs

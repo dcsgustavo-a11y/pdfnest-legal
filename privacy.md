@@ -54,6 +54,11 @@ We use the following infrastructure services only to make the platform work:
 * **Data we never see:** Card numbers, CVV, expiration dates.
 * **Compliance:** Stripe follows PCI-DSS 3.2.1 and GDPR.
 
+### 4.3 Chrome Extension Permissions
+* **activeTab & scripting:** Required solely to capture visible screen content and temporarily remove ad elements upon your explicit action.
+* **identity:** Used to authenticate your account via Google OAuth without storing passwords.
+* **storage:** Used to save user preferences (language) and local credit caches.
+
 ## 5. Data Sharing
 We NEVER sell, rent, or share your personal data with:
 * Advertising or marketing networks

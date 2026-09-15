@@ -13,10 +13,18 @@
     ul { padding-left: 20px; }
     code { background: #f6f8fa; padding: 2px 6px; border-radius: 4px; font-size: 90%; }
     .footer { margin-top: 40px; font-size: 13px; color: #6e7781; border-top: 1px solid #d0d7de; padding-top: 15px; }
+    .nav { margin-bottom: 20px; font-size: 14px; }
+    .nav a { color: #0969da; text-decoration: none; margin-right: 16px; }
+    .nav a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="card">
+    <div class="nav">
+      <a href="./">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+    </div>
+
     <h1>Privacy Policy - PDF NEST</h1>
 
     <h2>1. Introduction</h2>
@@ -34,40 +42,107 @@
     <p>You retain full control over all your visual data. PDF NEST has no access to what you capture.</p>
 
     <h2>3. Data We Collect</h2>
+
     <h3>3.1 Authentication Data</h3>
     <p>When you create an account, we collect:</p>
     <ul>
       <li><strong>Email Address</strong> (via Google OAuth)</li>
       <li><strong>Google Unique ID</strong> (unique identifier provided by Google)</li>
     </ul>
-    <p><strong>Purpose:</strong> To create and manage your account, enable login, and verify Pro access.</p>
+    <p><strong>Purpose:</strong> To create and manage your account, enable login, and password recovery.</p>
 
     <h3>3.2 Subscription and Usage Data</h3>
-    <p>We store in our Firestore database:</p>
+    <p>We store in our database:</p>
     <ul>
+      <li><strong>Free credits count</strong> available in your account</li>
       <li><strong>Subscription status</strong> (Free or PRO user)</li>
-      <li><strong>Stripe Customer ID</strong> (to match active subscriptions)</li>
-      <li><strong>Daily usage counters</strong> (for free tier limit verification)</li>
-      <li><strong>Last activity date</strong> (for administrative verification)</li>
+      <li><strong>Last activity date</strong> (for administrative purposes)</li>
     </ul>
+    <p><strong>Purpose:</strong> To track your usage plan, limit PDF generation according to your plan, and manage your subscription.</p>
 
     <h3>3.3 Payment Data</h3>
-    <p>We do not collect, view, process, or store credit card numbers, CVV codes, or bank details. Stripe processes all payments securely and in isolation.</p>
+    <p>We do not collect, view, process, or store:</p>
+    <ul>
+      <li>Credit card numbers</li>
+      <li>Expired card data</li>
+      <li>CVV/CVC codes</li>
+      <li>Any other financial information</li>
+    </ul>
+    <p><strong>Purpose:</strong> Stripe processes all payments securely and in isolation. We only receive transaction confirmations (approval/rejection).</p>
 
     <h2>4. Infrastructure and Third Parties</h2>
+    <p>We use the following infrastructure services only to make the platform work:</p>
+
+    <h3>4.1 Firebase/Firestore</h3>
     <ul>
-      <li><strong>Firebase / Firestore (Google Cloud):</strong> Cloud database used to store account IDs, emails, credits, and subscription status.</li>
-      <li><strong>Stripe:</strong> Payment processor for PRO subscriptions following PCI-DSS 3.2.1 and GDPR compliance.</li>
-      <li><strong>Chrome Permissions:</strong> <code>activeTab</code> and <code>scripting</code> for capturing visible tab content; <code>identity</code> for Google OAuth; <code>storage</code> for local settings.</li>
+      <li><strong>Function:</strong> Database to store User ID, email, credits, and subscription status.</li>
+      <li><strong>Data NOT stored:</strong> No visual content, images, or PDFs.</li>
+      <li><strong>Compliance:</strong> Google service with GDPR/LGPD compliance.</li>
+    </ul>
+
+    <h3>4.2 Stripe</h3>
+    <ul>
+      <li><strong>Function:</strong> Payment processing for PRO subscriptions.</li>
+      <li><strong>Data Stripe processes:</strong> Card data (in an isolated and secure manner).</li>
+      <li><strong>Data we never see:</strong> Card numbers, CVV, expiration dates.</li>
+      <li><strong>Compliance:</strong> Stripe follows PCI-DSS 3.2.1 and GDPR.</li>
+    </ul>
+
+    <h3>4.3 Chrome Extension Permissions</h3>
+    <ul>
+      <li><strong>activeTab &amp; scripting:</strong> Required solely to capture visible screen content and temporarily remove ad elements upon your explicit action.</li>
+      <li><strong>identity:</strong> Used to authenticate your account via Google OAuth without storing passwords.</li>
+      <li><strong>storage:</strong> Used to save user preferences (language) and local credit caches.</li>
     </ul>
 
     <h2>5. Data Sharing</h2>
-    <p>We NEVER sell, rent, or share your personal data with advertising networks, data brokers, or non-essential third parties.</p>
+    <p>We NEVER sell, rent, or share your personal data with:</p>
+    <ul>
+      <li>Advertising or marketing networks</li>
+      <li>Data brokers</li>
+      <li>Non-essential analytics companies</li>
+      <li>Any third party for any commercial reason</li>
+    </ul>
+    <p>Legitimate exceptions:</p>
+    <ul>
+      <li>Compliance with law or court order (if required by law)</li>
+      <li>Protection of rights and security (fraud, abuse, terms violations)</li>
+      <li>Firebase and Stripe (as described in Section 4)</li>
+    </ul>
 
-    <h2>6. Data Retention & Deletion</h2>
-    <p>Account data is kept while your account is active. You may request immediate deletion of your account and data at any time by contacting us.</p>
+    <h2>6. Data Retention</h2>
+    <ul>
+      <li><strong>Account data (email, Google ID):</strong> Kept while your account is active. Can be deleted at any time upon request.</li>
+      <li><strong>Subscription history:</strong> Kept for 24 months for accounting and tax purposes (as required by law).</li>
+      <li><strong>Transaction logs (Stripe):</strong> Managed by Stripe according to their retention policy.</li>
+    </ul>
+    <p>Upon request for deletion, your personal data will be removed within 30 days, except when the law requires retention (e.g., tax records).</p>
 
-    <h2>7. Contact</h2>
+    <h2>7. Your Rights</h2>
+    <p>Under GDPR (EU) and LGPD (Brazil), you have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> your personal data</li>
+      <li><strong>Correct</strong> inaccurate information</li>
+      <li><strong>Delete</strong> your data ("right to be forgotten")</li>
+      <li><strong>Export</strong> your data in a readable format</li>
+      <li><strong>Revoke</strong> consent for marketing</li>
+      <li><strong>Object</strong> to data processing</li>
+    </ul>
+    <p>To exercise these rights, contact us through the support form in the extension. We will respond within 15 business days.</p>
+
+    <h2>8. Security</h2>
+    <ul>
+      <li>All data is transmitted via <strong>HTTPS/TLS</strong> (encryption in transit).</li>
+      <li>Passwords are not stored in plain text (we use Google OAuth authentication).</li>
+      <li>Database access is restricted and audited.</li>
+      <li>In-browser processing is isolated and sandboxed.</li>
+    </ul>
+    <p>However, no system is 100% secure. If we discover a data breach, we will notify you within 72 hours.</p>
+
+    <h2>9. Changes to this Policy</h2>
+    <p>We may update this Privacy Policy occasionally. Your continued use of PDF NEST after the changes means consent to the new policy.</p>
+
+    <h2>10. Contact</h2>
     <p>For any questions or data requests, contact us at: <strong>dcsgustavo@gmail.com</strong></p>
 
     <div class="footer">

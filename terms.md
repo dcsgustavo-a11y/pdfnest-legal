@@ -39,7 +39,7 @@ We will notify you of price increases 30 days in advance. You can cancel before 
 * **Processor:** Stripe (third-party payment company)
 * **Your responsibility:** Provide accurate and complete payment information
 * **Authorization:** By subscribing to PRO, you authorize monthly automatic charges
-* **Refunds:** We do not offer refunds for months already paid (you can cancel at any time to avoid future charges)
+* **Refunds:** You can change your mind about PRO, for any reason, until 14 days after your first payment, and we refund that payment in full, even if you have used PRO. To do it, email support@usepdfnest.com from the Google account you use in PDFNest. After that, you can cancel at any time and PRO stays on until the end of the period you paid for, without a partial refund. This does not limit the rights the law gives you.
 * **Cancellation:** Can be done at any time in the "Subscription" section of your account
 
 ## 6. Intellectual Property Rights
